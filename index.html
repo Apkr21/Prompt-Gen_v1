@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en" data-color-scheme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Prompt Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1 class="header-title">AI Prompt Generator</h1>
+            <p class="header-subtitle">Transform simple ideas into world-class AI prompts</p>
+        </header>
+
+        <main class="main-content">
+            <section class="input-section">
+                <div class="input-container">
+                    <input 
+                        type="text" 
+                        id="topicInput" 
+                        class="form-control topic-input" 
+                        placeholder="Enter your topic or idea (e.g., learn something new, make money online, make 15k in 15 days)"
+                        maxlength="200"
+                    >
+                    <button id="generateBtn" class="btn btn--primary generate-btn">
+                        <span class="btn-text">Generate Prompts</span>
+                        <div class="loading-spinner hidden"></div>
+                    </button>
+                </div>
+                <div class="input-hint">
+                    Try topics like: "improve productivity", "start a business", "learn digital marketing"
+                </div>
+            </section>
+
+            <section class="output-section" id="outputSection">
+                <div class="prompts-container" id="promptsContainer">
+                    <!-- Generated prompts will appear here -->
+                </div>
+                
+                <div class="empty-state" id="emptyState">
+                    <div class="empty-state-icon">✨</div>
+                    <h3>Ready to Generate</h3>
+                    <p>Enter a topic above and click "Generate Prompts" to create professional AI prompts</p>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <div class="toast" id="toast">
+        <span class="toast-message"></span>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
